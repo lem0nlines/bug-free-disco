@@ -3,8 +3,7 @@ body {
 }
 
 header {
-  background-color: black;
-  background-image: url("headergif.gif");
+  background-image: url("img/headergif.gif");
   width: 800px;
   height: 400px;
   color: green;
