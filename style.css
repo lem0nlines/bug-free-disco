@@ -9,6 +9,7 @@ header {
   position: absolute;
   text-align: center;
   font-size: 256px;
+  transform: scale(1.0, 0.5);
 }
 
 p {
