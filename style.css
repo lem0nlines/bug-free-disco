@@ -4,12 +4,11 @@ header {
   background-color: #ffffff;
   background-image: url("img/headergif.gif");
   background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
   width: 800px;
   height: 400px;
   position: absolute;
   text-align: center;
+  font-size: 56px;
 }
 
 p {
