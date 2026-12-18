@@ -3,15 +3,14 @@ h1 {
   width: 100%;
   height: 250px;
   position: fixed;
+  margin: none;
 }
 
 div {
   background-color: grey;
   width: 800px;
   height: 2000px;
-  display: flex;
-  align-items: center;
-  justify-content: center
+  margin: auto;
 }
 
 header {
@@ -35,4 +34,5 @@ footer {
   width: 100%;
   height: 250px;
   position: fixed;
+  margin: 0;
 }
