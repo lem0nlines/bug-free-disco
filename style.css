@@ -13,7 +13,7 @@ div {
   margin: auto;
 }
 
-header {
+h3 {
   background-color: #ffffff;
   background-image: url("img/headergif.gif");
   background-repeat: no-repeat;
@@ -22,7 +22,6 @@ header {
   position: absolute;
   text-align: center;
   font-size: 256px;
-  transform: scale(1.0, 0.5);
 }
 
 p {
