@@ -4,6 +4,7 @@ h1 {
   height: 250px;
   position: fixed;
   margin: none;
+  z-index: 1000;
 }
 
 div {
